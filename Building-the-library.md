@@ -1,3 +1,28 @@
 LibPeConv uses [CMake](https://cmake.org/), so you need to have it installed on your machine.
 
 With the help of CMake you can generate a project appropriate for your build environment. The recommended one is Visual Studio.
+
+<hr/>
+
+1. Clone the repository with the help of [Git](https://git-scm.com/download/win)
+
+```console
+git clone https://github.com/hasherezade/libpeconv.git
+```
+
+2. Open [CMake GUI](https://cmake.org/)
+
+2.1 Set paths
++ "Where the source is" : set path to the cloned repository
++ "Where to build the binaries" : set where to save the generated Visual Studio project
+
+2.2 Configure the project
++ Press "Configure"
++ "Specify the generator for the project": choose the Visual Studio version that is **installed on your machine**.
++ At this point you must also decide if you want to build 32 or 64 bit version of the library, and choose the appropriate option.
++ Press "Finish"
++ If you want to change the selected options, you need to configure the project again. But, to be able to do so, you need to first delete cache: `File`-> `Delete cache`
+
+2.2 Generate the project
++ Press "Generate"
++ Finally, you can open the generated project in Visual Studio - manually or by clicking the button "Open Project"
