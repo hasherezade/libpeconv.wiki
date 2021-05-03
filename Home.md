@@ -1,1 +1,7 @@
 Welcome to the libpeconv wiki!
+
+
+Table of Contents
+--
++  [Building the library](https://github.com/hasherezade/libpeconv/wiki/Building-the-library)
++  [How to add *LibPEConv* to your Visual Studio project](https://github.com/hasherezade/libpeconv/wiki/How-to-add-LibPEConv-to-your-Visual-Studio-project)
