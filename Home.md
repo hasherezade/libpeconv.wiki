@@ -1,6 +1,6 @@
 Welcome to the libpeconv wiki!
 
-+ 📖 **See also: the [API documentation](https://hasherezade.github.io/libpeconv/docs/html/index.html).**
++ 📖 **See also: the [API documentation](https://hasherezade.github.io/libpeconv/).**
 
 Table of Contents
 --
