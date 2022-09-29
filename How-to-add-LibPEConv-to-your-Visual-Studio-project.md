@@ -31,6 +31,8 @@ B) Library Directories (to the directory where the `libpeconv.lib` is)
 
 ###  2.2 Use the same character set as libPeConv:
 
+This depends on the options that were set in CMake, [here](#22-configure-the-build-settings).
+
 + If libPeConv was built in the Multibyte mode (default), the  same mode has to be set in the project that uses it:
 
 ![](img/project_set_charset.png)
