@@ -3,7 +3,7 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 ##  1. Add libPEConv library to your project
 
-###  1.1. First you need to add paths for the headers and for the lib.
+###  1.1. Add paths for the headers and the lib.
 
 + In `Project`->`Properties`->`VC++ Directories`: set two things: 
   + Include Directories (to [LibPEConv headers](https://github.com/hasherezade/libpeconv/tree/master/libpeconv/include)) 
@@ -14,13 +14,13 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 ![](img/project_lib_path.png)
 
-###  1.2. Then you need to add `libpeconv.lib` to the dependencies
+###  1.2. Add `libpeconv.lib` to the project dependencies
 
 + In `Project`->`Properties`->`Linker`->`Input`: Additional Dependencies add `libpeconv.lib`
 
 ![](img/project_lib_dependency.png)
 
-##  2. Make sure that your project uses compatibile settings
+##  2. Make sure that your project uses compatible settings
 
 ###  2.1 Build as Multihreaded (`/MT`)
 
@@ -36,7 +36,7 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 + If libPeConv was built in the Unicode mode (CMake option `PECONV_UNICODE` was set), the current project should also have Unicode characterset enabled.
 
-##  3. Include LibPEConv to your project
+##  3. Include LibPEConv into your project
 
 Once everything is added, you can include libpeconv header to your source code:
 
