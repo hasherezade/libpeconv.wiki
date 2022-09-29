@@ -55,9 +55,13 @@ Now you can select the options specific to the project, i.e.
 
 ![](img/build_install.png)
 
-+ If the installation was successful, all the relevant elements should be copied:
++ If the installation was successful, all the relevant elements should be copied
+
+`libpeconv.lib` into `{INSTALL_DIR}\lib`:
 
 ![](img/build_install_res1.png)
+
+libpeconv headers into into `{INSTALL_DIR}\includes`:
 
 ![](img/build_install_res2.png)
 
