@@ -16,12 +16,16 @@ git clone https://github.com/hasherezade/libpeconv.git
 + "Where the source is" : set path to the cloned repository
 + "Where to build the binaries" : set where to save the generated Visual Studio project
 
+![](../img/cmake_step1.png)
+
 2.2 Configure the project
 + Press "Configure"
 + "Specify the generator for the project": choose the Visual Studio version that is **installed on your machine**.
 + At this point you must also decide if you want to build 32 or 64 bit version of the library, and choose the appropriate option.
 + Press "Finish"
 + If you want to change the selected options, you need to configure the project again. But, to be able to do so, you need to first delete cache: `File`-> `Delete cache`
+
+![](../img/cmake_step2.png)
 
 2.2 Generate the project
 + Press "Generate"
