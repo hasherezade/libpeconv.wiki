@@ -22,7 +22,7 @@ Open [CMake GUI](https://cmake.org/)
 
 ![](img/cmake_step1.png)
 
-###  2.2 Configure the project
+###  2.2 Configure the build settings
 + Press "Configure"
 + "Specify the generator for the project": choose the Visual Studio version that is **installed on your machine**.
 + At this point you must also decide if you want to build 32 or 64 bit version of the library, and choose the appropriate option.
@@ -32,6 +32,7 @@ Open [CMake GUI](https://cmake.org/)
 ![](img/cmake_step2.png)
 
 ###  2.3 Choose project options
+
 Now you can select the options specific to the project, i.e.
 + The directory where the project will be installed after build [step 1]
 + Whether or not to build testcases [step 2]
@@ -40,6 +41,7 @@ Now you can select the options specific to the project, i.e.
 ![](img/cmake_step3.png)
 
 ###  2.4 Generate the project
+
 + Press "Generate"
 + Finally, you can open the generated project in Visual Studio - manually or by clicking the button "Open Project"
 
