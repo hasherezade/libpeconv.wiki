@@ -23,9 +23,9 @@ B) Library Directories (to the directory where the `libpeconv.lib` is)
 
 ##  2. Make sure that your project uses compatible settings
 
-###  2.1 Build as Multihreaded (`/MT`)
+###  2.1 Build as Multi-threaded (`/MT`)
 
-+ libPeConv was built as Multithreaded, so application that use it needs to be built in the same mode
++ libPeConv was built as Multi-threaded, so application that use it needs to be built in the same mode
 
 ![](img/project_set_mt.png)
 
@@ -33,11 +33,11 @@ B) Library Directories (to the directory where the `libpeconv.lib` is)
 
 This depends on the options that were set in CMake, [here](./Building-the-library#22-configure-the-build-settings).
 
-+ If libPeConv was built in the Multibyte mode (default), the  same mode has to be set in the project that uses it:
++ If libPeConv was built in the Multi-byte mode (default), the  same mode has to be set in the project that uses it:
 
 ![](img/project_set_charset.png)
 
-+ If libPeConv was built in the Unicode mode (CMake option `PECONV_UNICODE` was set), the current project should also have Unicode characterset enabled.
++ If libPeConv was built in the Unicode mode (CMake option `PECONV_UNICODE` was set), the current project should also have Unicode Character Set enabled.
 
 ##  3. Include LibPEConv into your project
 
