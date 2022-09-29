@@ -38,3 +38,5 @@ Now you can select the options specific to the project, i.e.
 2.3 Generate the project
 + Press "Generate"
 + Finally, you can open the generated project in Visual Studio - manually or by clicking the button "Open Project"
+
+![](img/cmake_step4.png)
