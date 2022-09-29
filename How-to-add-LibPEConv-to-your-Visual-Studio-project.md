@@ -1,7 +1,7 @@
 Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki/Building-the-library), adding it to your existing Visual Studio project is easy.
 
 
-1. Add `libPEConv` library to your project
+###  1. Add libPEConv library to your project
 
 1.1. First you need to add paths for the headers and for the lib.
 
@@ -20,7 +20,7 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 ![](img/project_lib_dependency.png)
 
-2. Make sure that your project uses compatibile settings
+###  2. Make sure that your project uses compatibile settings
 
 2.1 Build as Multihreaded (`/MT`)
 
@@ -34,7 +34,9 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 + If libPeConv was built in the Unicode mode (CMake option `PECONV_UNICODE` set), the current project should also have Unicode characterset enabled.
 
-3. Once everything is added, you can include LibPEConv to your project using:
+###  3. Include LibPEConv to your project
+
+Once everything is added, you can include libpeconv header to your source code:
 
 ```cpp
 #include <peconv.h>
