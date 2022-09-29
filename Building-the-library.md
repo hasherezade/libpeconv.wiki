@@ -33,7 +33,7 @@ Now you can select the options specific to the project, i.e.
 + The charset with which the library is built: Multibyte (ANSI) or Unicode
 + Whether or not to build testcases
 
-![](img/cmake_step1.png)
+![](img/cmake_step3.png)
 
 2.3 Generate the project
 + Press "Generate"
