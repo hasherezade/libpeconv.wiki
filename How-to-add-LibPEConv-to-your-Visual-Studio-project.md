@@ -1,7 +1,9 @@
-Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki/Building-the-library), adding it to your existing Visual Studio project is easy.
+Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki/Building-the-library), adding it to your existing Visual Studio project is easy. This small guide will walk you through all the important steps.
 
-*Note, that alternatively you can use a ready-made template project, available here:*
-+  https://github.com/hasherezade/libpeconv_tpl
+> **Note, that alternatively you can use a ready-made template project, available here:**
+> +  https://github.com/hasherezade/libpeconv_tpl
+>
+> The template automates the whole process, along with building the library itself.
 
 ##  1. Add libPEConv library to your project
 
