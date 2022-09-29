@@ -1,1 +1,1 @@
-~ hasherezade (@hasherezade), 2022 ~
+[libPEConv Wiki](https://github.com/hasherezade/libpeconv/wiki), by [hasherezade](https://hasherezade.github.io/), 2022
