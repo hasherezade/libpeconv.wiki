@@ -32,6 +32,8 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 ![](img/project_set_charset.png)
 
++ If libPeConv was built in the Unicode mode (CMake option `PECONV_UNICODE` set), the current project should also have Unicode characterset enabled.
+
 4. Once everything is added, you can include LibPEConv to your project using:
 
 ```cpp
