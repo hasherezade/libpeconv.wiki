@@ -24,6 +24,8 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 2.1 Build as Multihreaded (`/MT`)
 
++ libPeConv was built as Multithreaded, so application that use it needs to be built in the same mode
+
 ![](img/project_set_mt.png)
 
 2.2 Use the same character set as libPeConv:
