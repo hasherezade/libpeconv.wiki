@@ -4,13 +4,17 @@ With the help of CMake you can generate a project appropriate for your build env
 
 <hr/>
 
-1. Clone the repository with the help of [Git](https://git-scm.com/download/win)
+###  1. Clone the repository 
+
+With the help of [Git](https://git-scm.com/download/win) run:
 
 ```console
 git clone https://github.com/hasherezade/libpeconv.git
 ```
 
-2. Open [CMake GUI](https://cmake.org/)
+###  2. Generate a project with CMake
+
+Open [CMake GUI](https://cmake.org/)
 
 2.1 Set paths
 + "Where the source is" : set path to the cloned repository
@@ -41,7 +45,7 @@ Now you can select the options specific to the project, i.e.
 
 ![](img/cmake_step4.png)
 
-3. Building and installing
+###  3. Build and install
 
 + Build the project in `Release` mode:
 
