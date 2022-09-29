@@ -29,9 +29,9 @@ git clone https://github.com/hasherezade/libpeconv.git
 
 2.2 Choose project options
 Now you can select the options specific to the project, i.e.
-+ The directory where the project will be installed after built
-+ Whether or not to build testcases
-+ The charset with which the library is built: Multibyte (ANSI) or Unicode
++ The directory where the project will be installed after build [step 1]
++ Whether or not to build testcases [step 2]
++ The charset with which the library is built: Multibyte (ANSI) or Unicode [step 3]
 
 ![](img/cmake_step3.png)
 
@@ -50,3 +50,16 @@ Now you can select the options specific to the project, i.e.
 + If everything went fine, `libpeconv.lib` should be generated:
 
 ![](img/build_ok.png)
+
++ Now you can install the library, along with the headers, to into the directory you previously selected (2.2 , step 1)
+
+![](img/build_install.png)
+
++ If the installation was successful, all the relevant elements should be copied:
+
+![](img/build_install_res1.png)
+
+![](img/build_install_res2.png)
+
+
+
