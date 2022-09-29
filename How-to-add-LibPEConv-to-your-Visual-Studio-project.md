@@ -37,7 +37,7 @@ This depends on the options that were set in CMake, [here](./Building-the-librar
 
 ![](img/project_set_charset.png)
 
-+ If libPeConv was built in the Unicode mode (CMake option `PECONV_UNICODE` was set), the current project should also have Unicode Character Set enabled.
++ If libPeConv was built in the Unicode mode (CMake option `PECONV_UNICODE` was set), the current project should also have Unicode Character Set enabled (`Use Unicode Character Set`)
 
 ##  3. Include LibPEConv into your project
 
