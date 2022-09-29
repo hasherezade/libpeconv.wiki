@@ -30,8 +30,8 @@ git clone https://github.com/hasherezade/libpeconv.git
 2.2 Choose project options
 Now you can select the options specific to the project, i.e.
 + The directory where the project will be installed after built
-+ The charset with which the library is built: Multibyte (ANSI) or Unicode
 + Whether or not to build testcases
++ The charset with which the library is built: Multibyte (ANSI) or Unicode
 
 ![](img/cmake_step3.png)
 
