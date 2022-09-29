@@ -40,3 +40,13 @@ Now you can select the options specific to the project, i.e.
 + Finally, you can open the generated project in Visual Studio - manually or by clicking the button "Open Project"
 
 ![](img/cmake_step4.png)
+
+3. Building and installing
+
++ Build the project in `Release` mode:
+
+![](img/build_release.png)
+
++ If everything went fine, `libpeconv.lib` should be generated:
+
+![](img/build_ok.png)
