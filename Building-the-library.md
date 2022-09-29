@@ -65,4 +65,4 @@ libpeconv headers into into `{INSTALL_DIR}\includes`:
 
 ![](img/build_install_res2.png)
 
-Now you can use the generated lib, along with the headers, to add libPEconv into your own project.
+Now you can use the generated lib, along with the headers, to add libPEconv into your own project. More details described [here](https://github.com/hasherezade/libpeconv/wiki/How-to-add-LibPEConv-to-your-Visual-Studio-project).
