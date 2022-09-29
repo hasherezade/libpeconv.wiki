@@ -25,7 +25,7 @@ B) Library Directories (to the directory where the `libpeconv.lib` is)
 
 ###  2.1 Build as Multi-threaded (`/MT`)
 
-+ libPeConv was built as Multi-threaded, so application that use it needs to be built in the same mode (`C/C++`-> `Code Generation` -> `Runtime Library` : `Multi-threaded (/MT)`
++ libPeConv was built as Multi-threaded, so application that use it needs to be built in the same mode (`C/C++`-> `Code Generation` -> `Runtime Library` : `Multi-threaded (/MT)`)
 
 ![](img/project_set_mt.png)
 
