@@ -61,7 +61,7 @@ Now you can select the options specific to the project, i.e.
 
 ###  3.2 Install
 
-+ Now you can install the library, along with the headers, to into the directory you previously selected (2.2 , step 1)
++ Now you can install the library, along with the headers, to into the directory you previously selected ([2.3](#23-choose-project-options) , step 1)
 
 ![](img/build_install.png)
 
