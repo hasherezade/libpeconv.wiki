@@ -5,18 +5,19 @@ Once you [built libPEConv library](https://github.com/hasherezade/libpeconv/wiki
 
 ###  1.1. Add paths for the headers and the lib.
 
-+ In `Project`->`Properties`->`VC++ Directories`: set two things: 
-  + Include Directories (to [LibPEConv headers](https://github.com/hasherezade/libpeconv/tree/master/libpeconv/include)) 
++ In `Project`->`Properties`->`VC++ Directories`, set two things: 
+
+A) Include Directories (to [LibPEConv headers](https://github.com/hasherezade/libpeconv/tree/master/libpeconv/include)) 
 
 ![](img/project_include.png)
 
-+ Library Directories (to the directory where the `libpeconv.lib` is)
+B) Library Directories (to the directory where the `libpeconv.lib` is)
 
 ![](img/project_lib_path.png)
 
 ###  1.2. Add `libpeconv.lib` to the project dependencies
 
-+ In `Project`->`Properties`->`Linker`->`Input`: Additional Dependencies add `libpeconv.lib`
++ In `Project`->`Properties`->`Linker`->`Input`: `Additional Dependencies` add `libpeconv.lib`
 
 ![](img/project_lib_dependency.png)
 
